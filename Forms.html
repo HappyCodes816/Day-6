@@ -1,17 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
+<html>
+  <head>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
-    <title>Replit</title>
-    <link href="style.css" rel="stylesheet" type="text/css"/>
-</head>
-<body>
-    <h1>Personal details form</h1>
-      <form>
-        <label>Roblox Username:</label><br>
-        <input type="text" id="name"><br><br>
-
-      </form>
-</body>
+    <title>replit</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+	  <form>
+		  <fieldset>
+			  <!-- The fieldset tag is used to group related elements in a form and draws a box around them-->
+			  <legend>Roblox Username:</legend>
+            <label>Roblox Username:</label>
+            <!--placeholder attribute can be used to provide extra information about entry to be made-->
+            <input type="text" id="fname" placeholder="Enter Username"><br><br>
+                        <label> alt account Roblox Username:</label>
+                        <!--placeholder attribute can be used to provide extra information about entry to be made-->
+                        <input type="text" id="fname" placeholder="Enter Username"><br><br>
+             <label>Email:</label>
+             <input type="text" id="email"><br><br>
+             <label>Display Name:</label>
+             <input type="text" id="displayname"><br><br>
+			  <label>(ONLY CHOOSE ONE!)Avatar:</label><br>
+			  <input type="radio" id="gender" value="female avatar">Female Avatar<br>
+			  <input type="radio" id="gender" value="male avatar">Male Avatar<br><br>
+			  <label>Birthday(Optional):</label>
+			  <input type="date" id="birthday" name="birthday"><br><br>
+		  </fieldset>
+	  </form>
+  </body>
 </html>
